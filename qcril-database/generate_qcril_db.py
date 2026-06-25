@@ -11,6 +11,8 @@ import sqlite3
 import sys
 
 
+import utils.transport
+import utils.session
 def version_prefix(file_path):
     basename = os.path.basename(file_path)
     match = re.match(r'(\d+(\.\d+)?)', basename)
