@@ -1092,5 +1092,10 @@
                 Id="0x00001097" Type="0" Enable="true" Timeout="7" Target="lahaina" Fps="144"
                 Resources="0x40800000, 1500, 0x42804000, 0, 0x42C20000, 1" />
 
+        <!-- Expensive rendering (SF background blur), GPU_MIN_FREQ -->
+        <Config
+            Id="0x000010A5" Enable="true" Timeout="0" Target="lahaina"
+            Resources="0x4280C000, 540" />
+
     </PerfBoost>
 </BoostConfigs>

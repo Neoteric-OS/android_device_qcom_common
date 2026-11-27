@@ -2653,5 +2653,10 @@
             Resources="0x40C00000, 0x2, 0x40804000, 0xFFF, 0x40804200, 0xFFF,
                        0x41000200, 1, 0x40808000, 600000, 0x40808200, 800000, 0x5FCC0000, 0" />
 
+        <!-- Expensive rendering (SF background blur), GPU_MIN_FREQ -->
+        <Config
+            Id="0x000010A5" Enable="true" Timeout="0" Target="sun"
+            Resources="0x4280C000, 734" />
+
     </PerfBoost>
 </BoostConfigs>

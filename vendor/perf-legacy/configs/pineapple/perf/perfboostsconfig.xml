@@ -2030,6 +2030,11 @@
                         0x40808000, 1497000, 0x40808100, 1017000, 0x40808200, 633000, 0x40C00000, 2,
                         0x4303C000, 0xA6428, 0x43480000, 0x114900, 0x41848000, 0xE3C88"/>
 
+        <!-- Expensive rendering (SF background blur), GPU_MIN_FREQ -->
+        <Config
+            Id="0x000010A5" Enable="true" Timeout="0" Target="pineapple"
+            Resources="0x4280C000, 680" />
+
     </PerfBoost>
 </BoostConfigs>
 <!-- END Performance_BoostFramework -->

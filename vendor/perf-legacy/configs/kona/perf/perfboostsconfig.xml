@@ -1540,5 +1540,10 @@
         <Config
             Id="0x00001094" Type="240" Enable="true" Target="QRB3165" Timeout="0"
             Resources="0x40CA4000, 2" />
+        <!-- Expensive rendering (SF background blur), GPU_MIN_FREQ -->
+        <Config
+            Id="0x000010A5" Enable="true" Timeout="0" Target="kona"
+            Resources="0x4280C000, 441" />
+
     </PerfBoost>
 </BoostConfigs>

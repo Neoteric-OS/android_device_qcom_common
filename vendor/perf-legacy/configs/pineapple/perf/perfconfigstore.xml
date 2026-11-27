@@ -80,6 +80,7 @@ ________________________________________________________________________________
                 <Prop Name="ro.lmk.cache_percent"               Value="10" />
 
                 <Prop Name="vendor.perf.gestureflingboost.enable" Value="true" />
+                <Prop Name="vendor.perf.expensive_rendering" Value="1" />
                 <Prop Name="ro.vendor.qti.sys.fw.bg_apps_limit" Value="96"/>
                 <Prop Name="ro.vendor.qti.sys.fw.bg_apps_limit" Value="60"       Ram="8"           Target="cliffs"/>
                 <Prop Name="ro.vendor.at_library" Value="libqti-at.so" />
