@@ -13,4 +13,4 @@
 # limitations under the License.
 
 # Get non-open-source specific aspects.
-$(call inherit-product-if-exists, vendor/qcom/common/vendor/qti-qspm-6.1/qti-qspm-6.1-vendor.mk)
+$(call inherit-product-if-exists, vendor/qcom/common/vendor/qspm-6.1/qspm-6.1-vendor.mk)
